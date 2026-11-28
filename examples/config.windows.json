@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "installation": "windows-lab",
+  "customer": "fictional-customer",
+  "state_dir": "C:\\WinMENT-Connector-Dev\\state",
+  "mode": "docimp",
+  "winmentor_dir": "C:\\WinMENT-Dev",
+  "vendor_sha256": "7cbba47d34842a554178d85546e39c9cad4b06cb077c0c18f11c47a310d2921b",
+  "timeout_seconds": 180,
+  "companies": [{
+    "id": "testdev", "directory": "TESTDEV", "operator": "REPLACE_OPERATOR",
+    "password_secret": "testdev-password",
+    "operations": ["catalogs.read", "stock.read", "suppliers.balance.read", "customers.balance.read", "incoming.read", "timesheet.export"],
+    "periods": ["2026-10"], "warehouses": ["TST"], "accounting_types": ["MDEP"],
+    "allow_replacements": false
+  }],
+  "integrations": [{
+    "id": "erp-demo", "companies": ["testdev"],
+    "operations": ["catalogs.read", "stock.read", "suppliers.balance.read", "customers.balance.read", "incoming.read", "timesheet.export"]
+  }]
+}

@@ -1,0 +1,45 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Per-installation secrets and runtime data
+.env
+.env.*
+!.env.example
+config/local/
+secrets/
+runtime/
+logs/
+backups/
+*.log
+*.pml
+*.db
+*.DB
+*.sqlite*
+*.pem
+*.key
+*.pfx
+*.p12
+*.c2v
+*.v2c
+
+# Vendor installers and executable artifacts
+vendor-kits/
+*.exe
+*.dll
+*.zip
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

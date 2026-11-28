@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "installation": "lab-linux",
+  "customer": "fictional-customer",
+  "state_dir": "/tmp/winmentor-connector-demo",
+  "mode": "mock",
+  "timeout_seconds": 30,
+  "companies": [{
+    "id": "testdev", "directory": "TESTDEV", "operator": "TEST_OPERATOR",
+    "password_secret": "testdev-password",
+    "operations": ["catalogs.read", "stock.read", "suppliers.balance.read", "customers.balance.read", "incoming.read", "incoming.delivery.import", "incoming.invoice.import", "timesheet.export"],
+    "periods": ["2026-10"], "warehouses": ["TST"], "accounting_types": ["MDEP"],
+    "allow_replacements": false
+  }],
+  "integrations": [{
+    "id": "erp-demo", "companies": ["testdev"],
+    "operations": ["catalogs.read", "stock.read", "suppliers.balance.read", "customers.balance.read", "incoming.read", "incoming.delivery.import", "incoming.invoice.import", "timesheet.export"]
+  }]
+}
